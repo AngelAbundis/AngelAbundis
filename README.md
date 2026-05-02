@@ -1,6 +1,6 @@
 # Hi, I'm Angel Abundis 👋
 
-**Senior Fintech Product & Program Leader | Insurance, Lending, AI | Author x3**
+Senior Fintech Product & Program Leader | Mortgage/Real Estate, Insurance, AI | Author x3
 
 📍 Buckeye, AZ (Phoenix West Valley)
 
